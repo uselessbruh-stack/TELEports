@@ -6,7 +6,7 @@ This project was developed as part of the **FOSS Fest Winter** hackathon. We are
 
 ## ✨ Features
 - 🔹 **Built with TDLib** – Uses Telegram Database Library (TDLib) for seamless integration
-- 🔹 **QML Frontend & C++ Backend** – QML for UI and C++ for backend & mediator logic
+- 🔹 **QML Frontend & C++ Backend** – QML for UI and C++ for backend and mediator logic
 - 🔹 **Improved UI & Performance** – A smoother and faster experience
 - 🔹 **Additional Features** – More capabilities beyond the stock TELEports app
 - 🔹 **Ubuntu Touch Integration** – Seamless adaptation to the platform
